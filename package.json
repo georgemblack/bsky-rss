@@ -11,12 +11,12 @@
     "format": "prettier . --write"
   },
   "dependencies": {
-    "hono": "^4.13.19"
+    "hono": "^4.13.22"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.168.0"
   }
 }
